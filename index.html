@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Temperature Converter</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <div class="background">
+
+        <!-- Decorative Icons -->
+
+        <i class="fa-regular fa-snowflake snow"></i>
+
+        <i class="fa-regular fa-sun sun"></i>
+
+        <!-- Main Card -->
+
+        <div class="container">
+
+            <!-- Heading -->
+
+            <div class="heading">
+
+                <i class="fa-solid fa-temperature-three-quarters temp-icon"></i>
+
+                <h1>Temperature Converter</h1>
+
+                <p>
+                    Convert temperatures between Celsius (°C),
+                    Fahrenheit (°F) and Kelvin (K)
+                </p>
+
+            </div>
+
+            <!-- Converter -->
+
+            <div class="converter">
+
+                <!-- Left -->
+
+                <div class="box">
+
+                    <label>From</label>
+
+                    <select id="from">
+
+                        <option value="celsius">Celsius (°C)</option>
+
+                        <option value="fahrenheit">Fahrenheit (°F)</option>
+
+                        <option value="kelvin">Kelvin (K)</option>
+
+                    </select>
+
+                    <input
+                        type="number"
+                        id="inputTemp"
+                        placeholder="Enter temperature">
+
+                </div>
+
+                <!-- Swap -->
+
+                <div class="swap">
+
+                    <button id="swap">
+
+                        <i class="fa-solid fa-right-left"></i>
+
+                    </button>
+
+                </div>
+
+                <!-- Right -->
+
+                <div class="box">
+
+                    <label>To</label>
+
+                    <select id="to">
+
+                        <option value="fahrenheit">Fahrenheit (°F)</option>
+
+                        <option value="celsius">Celsius (°C)</option>
+
+                        <option value="kelvin">Kelvin (K)</option>
+
+                    </select>
+
+                    <input
+                        type="text"
+                        id="outputTemp"
+                        placeholder="Converted value"
+                        readonly>
+
+                </div>
+
+            </div>
+
+            <!-- Convert Button -->
+
+            <button id="convertBtn">
+
+                Convert
+
+            </button>
+
+            <!-- Result -->
+
+            <div class="result">
+
+                <i class="fa-solid fa-circle-check"></i>
+
+                <span id="resultText">
+
+                    Converted temperature will appear here.
+
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
